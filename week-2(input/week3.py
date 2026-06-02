@@ -1,0 +1,15 @@
+a = [1,2,"apple","banana","jelly"]
+print(a)
+print(a[2])
+print(a[1:3])
+a.append("orange")
+print(a)
+a.remove("apple")
+print(a)
+a.insert(3,"annana")
+print(a)
+a.pop()
+print(a)
+a.clear()
+print(a)
+     
